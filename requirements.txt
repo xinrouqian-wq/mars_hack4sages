@@ -1,0 +1,7 @@
+streamlit
+streamlit-folium
+numpy
+seaborn
+matplotlib
+folium
+pandas
